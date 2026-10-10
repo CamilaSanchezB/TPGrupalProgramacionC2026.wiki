@@ -300,10 +300,10 @@ Toda nave nace con la **tripulación mínima**, en este orden: `Capitan`,
 
 | Cargo | Remuneración | % antigüedad | Extra |
 |---|---|---|---|
-| `Capitan` | 1000 | 0,10 | — |
+| `Capitan` | 1000 | 0,20 | — |
 | `Consejero` | 600 | 0,05 | 2 PG por consejo |
 | `Teniente` | 400 | 0,03 | — |
-| `Alferez` | 200 | 0,02 | — |
+| `Alferez` | 200 | 0,005 | — |
 
 Fórmula base, igual en los cuatro cargos:
 
