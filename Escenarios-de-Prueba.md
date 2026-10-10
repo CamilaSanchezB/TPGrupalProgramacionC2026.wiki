@@ -33,7 +33,7 @@ bitácora completa.
 
 ```mermaid
 flowchart LR
-    F["NaveFactory<br/>crearNave(&quot;combate&quot;)"] --> A["AsistenteDeComando"]
+    F["NaveFactory<br/>crearNave(combate)"] --> A["AsistenteDeComando"]
     A --> M["mision.realizar()"]
     M --> R["getResultado() == EXITOSA<br/>getEtapa() == CERRADA"]
     M --> I["getInforme() != null"]
@@ -140,15 +140,3 @@ Verifica que el capitán decorado cobre 2030 PG (2000 del cargo con antigüedad
 + 30 del subsidio vulcano) y que el consejero terrícola muestre sus cuatro
 conceptos por separado.
 
-## Cobertura por subsistema
-
-| Subsistema / patrón | A | B | C | D | Haberes |
-|---|---|---|---|---|---|
-| Factory | ✔ | ✔ | ✔ | ✔ | ✔ |
-| State (motor warp) | ✔ | | ✔ | | |
-| Template Method (misiones) | ✔ | ✔ | | | |
-| Decorator (orígenes) | | | | | ✔ |
-| Recursos y límites | ✔ | ✔ | | ✔ | |
-| Rechazos y bitácora | | ✔ | ✔ | ✔ | |
-| Informe de misión | ✔ | ✔ | | | |
-| Liquidación | | | | | ✔ |

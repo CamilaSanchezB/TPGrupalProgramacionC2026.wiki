@@ -135,9 +135,9 @@ cliente note la diferencia.
 
 ```mermaid
 flowchart LR
-    subgraph obj["new Vulcano(new Capitan(&quot;Spock&quot;, 10))"]
+    subgraph obj["new Vulcano(new Capitan(Spock, 10))"]
         direction LR
-        V["Vulcano<br/>origen = &quot;Vulcano&quot;<br/>+30"] -->|tripulante| C["Capitan<br/>nombre = &quot;Spock&quot;<br/>cargo = &quot;Capitan&quot;<br/>remuneracion = 1000<br/>porcentajeAntiguedad = 0.10<br/>antiguedad = 10"]
+        V["Vulcano<br/>origen = Vulcano<br/>+30"] -->|tripulante| C["Capitan<br/>nombre = Spock<br/>cargo = Capitan<br/>remuneracion = 1000<br/>porcentajeAntiguedad = 0.10<br/>antiguedad = 10"]
     end
     Cliente["LiquidadorHaberes"] -->|ve un Tripulante| V
 ```
