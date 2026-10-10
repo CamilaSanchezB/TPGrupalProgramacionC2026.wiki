@@ -4,7 +4,7 @@
 
 `LiquidadorHaberes` arma el recibo de cada tripulante (datos, conceptos y
 sueldo) y el total a pagar de una tripulación. Es el cliente principal del
-[patrón Decorator](Patron-Decorator-Tripulantes.md).
+[patrón Decorator](Patron-Decorator-Tripulantes).
 
 ## Cómo se forma un haber
 
@@ -172,4 +172,4 @@ sequenceDiagram
     C->>C: cantidadConsejos = 0
 ```
 
-Ver también los [contratos de `LiquidadorHaberes`](Contratos.md#liquidadorhaberes).
+Ver también los [contratos de `LiquidadorHaberes`](Contratos#liquidadorhaberes).

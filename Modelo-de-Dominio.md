@@ -2,8 +2,8 @@
 
 Diagrama de clases completo, con atributos y operaciones públicas relevantes.
 Para los diagramas focalizados de cada patrón ver las páginas
-[State](Patron-State-MotorWarp.md), [Template Method](Patron-Template-Method-Mision.md),
-[Decorator](Patron-Decorator-Tripulantes.md) y [Factory](Patron-Factory-Naves.md).
+[State](Patron-State-MotorWarp), [Template Method](Patron-Template-Method-Mision),
+[Decorator](Patron-Decorator-Tripulantes) y [Factory](Patron-Factory-Naves).
 
 ## Diagrama general
 

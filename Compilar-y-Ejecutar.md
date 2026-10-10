@@ -48,7 +48,7 @@ java -ea -cp target/classes presentacion.Main
 
 ## Activar las aserciones (importante)
 
-Buena parte de los [contratos](Contratos.md) se verifican con `assert`, y **la JVM
+Buena parte de los [contratos](Contratos) se verifican con `assert`, y **la JVM
 ignora las aserciones por defecto**. Sin `-ea`, las PRE internas de `Recursos`,
 `Nave`, `TripulantesCollection`, `Mision` y `Decorator` no se chequean.
 
@@ -94,7 +94,7 @@ mvn clean
 `Main` imprime, en orden: escenario A (las tres misiones con su informe y
 bitácora), escenario B (misión rechazada), escenario C (motor warp), escenario D
 (cargas rechazadas) y la liquidación de haberes. El detalle de cada uno está en
-[Escenarios de prueba](Escenarios-de-Prueba.md).
+[Escenarios de prueba](Escenarios-de-Prueba).
 
 ## Estructura del build
 

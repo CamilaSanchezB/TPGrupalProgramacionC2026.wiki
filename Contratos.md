@@ -2,7 +2,7 @@
 
 Los contratos del proyecto se documentan en Javadoc y se **verifican con
 `assert`**, por lo que hay que ejecutar con la opción `-ea`
-(ver [Compilar y ejecutar](Compilar-y-Ejecutar.md)).
+(ver [Compilar y ejecutar](Compilar-y-Ejecutar)).
 
 ## Convención del proyecto
 
@@ -88,7 +88,7 @@ sus contratos.
 
 ## `MotorWarp` y los estados
 
-Ver [Patrón State](Patron-State-MotorWarp.md#contratos) para la tabla completa de
+Ver [Patrón State](Patron-State-MotorWarp#contratos) para la tabla completa de
 transiciones.
 
 - **INV:** `estadoActual != null`.
@@ -113,7 +113,7 @@ transiciones.
 
 ## `Tripulante` y decoradores
 
-Ver [Patrón Decorator](Patron-Decorator-Tripulantes.md#contratos) para el detalle.
+Ver [Patrón Decorator](Patron-Decorator-Tripulantes#contratos) para el detalle.
 
 - **INV:** `nombre != null` y no vacío; `antiguedad >= 0`; `remuneracion >= 0`;
   `porcentajeAntiguedad >= 0` y finito; `cargo != null`; `origen != null`.
@@ -144,7 +144,7 @@ Ver [Patrón Decorator](Patron-Decorator-Tripulantes.md#contratos) para el detal
 
 ## `Mision`
 
-Ver [Patrón Template Method](Patron-Template-Method-Mision.md#contratos) para los
+Ver [Patrón Template Method](Patron-Template-Method-Mision#contratos) para los
 contratos de cada paso y hook.
 
 ## `LiquidadorHaberes`

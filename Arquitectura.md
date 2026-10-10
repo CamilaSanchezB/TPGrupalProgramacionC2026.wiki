@@ -110,4 +110,4 @@ flowchart TB
 - **Build**: Maven (`pom.xml`, `groupId ar.edu.unmdp`, `artifactId star-trek-java`).
 - **Encoding**: UTF-8.
 - **Aserciones**: los contratos se verifican con `assert`, por lo que hay que
-  ejecutar con `-ea`. Ver [Compilar y ejecutar](Compilar-y-Ejecutar.md).
+  ejecutar con `-ea`. Ver [Compilar y ejecutar](Compilar-y-Ejecutar).

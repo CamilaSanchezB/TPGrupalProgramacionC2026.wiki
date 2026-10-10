@@ -9,24 +9,24 @@ El diseño se apoya en cuatro patrones de diseño, uno por subsistema:
 
 | Patrón | Subsistema | Clase raíz | Página |
 |---|---|---|---|
-| **State** | Motor Warp | `EstadoMotorBase` | [Patrón State](Patron-State-MotorWarp.md) |
-| **Template Method** | Misiones | `Mision` | [Patrón Template Method](Patron-Template-Method-Mision.md) |
-| **Decorator** | Origen del tripulante | `Decorator` | [Patrón Decorator](Patron-Decorator-Tripulantes.md) |
-| **Factory** | Creación de naves | `NaveFactory` | [Patrón Factory](Patron-Factory-Naves.md) |
+| **State** | Motor Warp | `EstadoMotorBase` | [Patrón State](Patron-State-MotorWarp) |
+| **Template Method** | Misiones | `Mision` | [Patrón Template Method](Patron-Template-Method-Mision) |
+| **Decorator** | Origen del tripulante | `Decorator` | [Patrón Decorator](Patron-Decorator-Tripulantes) |
+| **Factory** | Creación de naves | `NaveFactory` | [Patrón Factory](Patron-Factory-Naves) |
 
 ## Índice
 
-- [Arquitectura](Arquitectura.md) — capas, paquetes y dirección de dependencias.
-- [Modelo de dominio](Modelo-de-Dominio.md) — diagrama de clases completo.
-- [Contratos](Contratos.md) — PRE / POST / INV de cada clase pública.
-- [Patrón State — Motor Warp](Patron-State-MotorWarp.md)
-- [Patrón Template Method — Misiones](Patron-Template-Method-Mision.md)
-- [Patrón Decorator — Tripulantes](Patron-Decorator-Tripulantes.md)
-- [Patrón Factory — Naves](Patron-Factory-Naves.md)
-- [Liquidación de haberes](Liquidacion-de-Haberes.md)
-- [Bitácora e informes](Bitacora-e-Informes.md)
-- [Escenarios de prueba](Escenarios-de-Prueba.md)
-- [Compilar y ejecutar](Compilar-y-Ejecutar.md)
+- [Arquitectura](Arquitectura) — capas, paquetes y dirección de dependencias.
+- [Modelo de dominio](Modelo-de-Dominio) — diagrama de clases completo.
+- [Contratos](Contratos) — PRE / POST / INV de cada clase pública.
+- [Patrón State — Motor Warp](Patron-State-MotorWarp)
+- [Patrón Template Method — Misiones](Patron-Template-Method-Mision)
+- [Patrón Decorator — Tripulantes](Patron-Decorator-Tripulantes)
+- [Patrón Factory — Naves](Patron-Factory-Naves)
+- [Liquidación de haberes](Liquidacion-de-Haberes)
+- [Bitácora e informes](Bitacora-e-Informes)
+- [Escenarios de prueba](Escenarios-de-Prueba)
+- [Compilar y ejecutar](Compilar-y-Ejecutar)
 
 ## Vista de 10.000 pies
 

@@ -18,7 +18,7 @@ independientes entre sí.
 
 ## Escenario A — las tres misiones
 
-**Qué prueba:** el [Template Method](Patron-Template-Method-Mision.md) completo
+**Qué prueba:** el [Template Method](Patron-Template-Method-Mision) completo
 sobre una `NaveCombate` (80 de combustible, 100 de energía), una misión por
 iteración.
 
@@ -64,7 +64,7 @@ consumo.
 
 ## Escenario C — motor warp
 
-**Qué prueba:** el [patrón State](Patron-State-MotorWarp.md) sobre una
+**Qué prueba:** el [patrón State](Patron-State-MotorWarp) sobre una
 `NaveCombate`.
 
 ### Secuencia válida 1 — con enfriamiento
@@ -123,8 +123,8 @@ operación rechazada.
 
 ## Test de liquidación de haberes
 
-**Qué prueba:** la combinación de [Decorator](Patron-Decorator-Tripulantes.md) y
-[liquidación](Liquidacion-de-Haberes.md).
+**Qué prueba:** la combinación de [Decorator](Patron-Decorator-Tripulantes) y
+[liquidación](Liquidacion-de-Haberes).
 
 1. `NaveCombate` con la tripulación mínima a bordo.
 2. Toma el capitán con `getTripulantesPorCargo("CAPITAN")` — la búsqueda ignora
