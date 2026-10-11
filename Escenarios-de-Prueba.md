@@ -4,11 +4,11 @@
 <p><code>presentacion.Main</code> ejecuta cuatro escenarios más un test de haberes, en este
 orden:</p>
 <pre><code class="language-java">public static void main(String[] args) {
-    escenarioA();               // las 3 misiones, camino feliz
-    escenarioB();               // misión rechazada por falta de recursos
-    escenarioC();               // secuencias válidas e inválidas del motor warp
-    escenarioD();               // cargas de recursos rechazadas
-    testLiquidacionHaberes();   // recibos con cargos y orígenes decorados
+    Test.ejecutarEscenarioA();  // las 3 misiones, camino feliz
+    Test.ejecutarEscenarioB();  // misión rechazada por falta de recursos
+    Test.ejecutarEscenarioC();  // secuencias válidas e inválidas del motor warp
+    Test.ejecutarEscenarioD();  // cargas de recursos rechazadas
+    Test.ejecutarLiquidacion(); // recibos con cargos y orígenes decorados
 }
 </code></pre>
 <p>Cada escenario arma su propia <code>Bitacora</code> y su propia nave, así que son
