@@ -4,6 +4,7 @@
 <p><code>presentacion.Main</code> ejecuta cuatro escenarios más un test de haberes, en este
 orden:</p>
 <pre><code class="language-java">public static void main(String[] args) {
+
     Test.ejecutarEscenarioA();  // las 3 misiones, camino feliz
     Test.ejecutarEscenarioB();  // misión rechazada por falta de recursos
     Test.ejecutarEscenarioC();  // secuencias válidas e inválidas del motor warp
