@@ -1,4 +1,51 @@
-# Escenarios de prueba
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Escenarios de prueba</h1>
+<p><code>presentacion.Main</code> ejecuta cuatro escenarios más un test de haberes, en este
+orden:</p>
+<pre><code class="language-java">public static void main(String[] args) {
+    escenarioA();               // las 3 misiones, camino feliz
+    escenarioB();               // misión rechazada por falta de recursos
+    escenarioC();               // secuencias válidas e inválidas del motor warp
+    escenarioD();               // cargas de recursos rechazadas
+    testLiquidacionHaberes();   // recibos con cargos y orígenes decorados
+}
+</code></pre>
+<p>Cada escenario arma su propia <code>Bitacora</code> y su propia nave, así que son
+independientes entre sí.</p>
+<h2>Escenario A — las tres misiones</h2>
+<p><strong>Qué prueba:</strong> el <a href="https://claude.ai/chat/Patron-Template-Method-Mision">Template Method</a> completo
+sobre una <code>NaveCombate</code> (80 de combustible, 100 de energía), una misión por
+iteración.</p>
+
+Iteración | Misión | Requisitos | Resultado esperado
+-- | -- | -- | --
+1 | MisionIntercepcion | (4, 5, 4) | EXITOSA, etapa CERRADA
+2 | MisionRecoleccion | (4, 5, 4) | EXITOSA, etapa CERRADA
+3 | MisionRetorno | (4, 0, 4) | EXITOSA (desgaste final 4 < 80)
+
+
+<p>Es el escenario que demuestra que el estado anterior se conserva ante una
+operación rechazada.</p>
+<h2>Test de liquidación de haberes</h2>
+<p><strong>Qué prueba:</strong> la combinación de <a href="https://claude.ai/chat/Patron-Decorator-Tripulantes">Decorator</a> y
+<a href="https://claude.ai/chat/Liquidacion-de-Haberes">liquidación</a>.</p>
+<ol>
+<li><code>NaveCombate</code> con la tripulación mínima a bordo.</li>
+<li>Toma el capitán con <code>getTripulantesPorCargo("CAPITAN")</code> — la búsqueda ignora
+mayúsculas.</li>
+<li>Le pone 10 años de antigüedad y el nombre <code>Test capitan</code>.</li>
+<li>Lo envuelve: <code>new Vulcano(capitan)</code>.</li>
+<li>Lo reemplaza en la colección: <code>editarTripulante("Test capitan", capitan)</code> —
+funciona porque <code>Decorator.getNombre()</code> delega en el envuelto.</li>
+<li>Agrega <code>new Terricola(new Consejero("Test consejero", 5, 10))</code>.</li>
+<li><code>liquidador.imprimirLiquidacion(miNave)</code>.</li>
+</ol>
+<p>Verifica que el capitán decorado cobre 3030 PG (1000 del cargo + 2000 de
+antigüedad, que sale de 1000 × 0,20 × 10, + 30 del subsidio vulcano) y que el
+consejero terrícola muestre sus cuatro conceptos por separado.</p></body></html><!--EndFragment-->
+</body>
+</html># Escenarios de prueba
 
 `presentacion.Main` ejecuta cuatro escenarios más un test de haberes, en este
 orden:
@@ -18,7 +65,7 @@ independientes entre sí.
 
 ## Escenario A — las tres misiones
 
-**Qué prueba:** el [Template Method](Patron-Template-Method-Mision) completo
+**Qué prueba:** el [[Template Method](https://claude.ai/chat/Patron-Template-Method-Mision)](Patron-Template-Method-Mision) completo
 sobre una `NaveCombate` (80 de combustible, 100 de energía), una misión por
 iteración.
 
@@ -64,7 +111,7 @@ consumo.
 
 ## Escenario C — motor warp
 
-**Qué prueba:** el [patrón State](Patron-State-MotorWarp) sobre una
+**Qué prueba:** el [[patrón State](https://claude.ai/chat/Patron-State-MotorWarp)](Patron-State-MotorWarp) sobre una
 `NaveCombate`.
 
 ### Secuencia válida 1 — con enfriamiento
@@ -123,8 +170,8 @@ operación rechazada.
 
 ## Test de liquidación de haberes
 
-**Qué prueba:** la combinación de [Decorator](Patron-Decorator-Tripulantes) y
-[liquidación](Liquidacion-de-Haberes).
+**Qué prueba:** la combinación de [[Decorator](https://claude.ai/chat/Patron-Decorator-Tripulantes)](Patron-Decorator-Tripulantes) y
+[[liquidación](https://claude.ai/chat/Liquidacion-de-Haberes)](Liquidacion-de-Haberes).
 
 1. `NaveCombate` con la tripulación mínima a bordo.
 2. Toma el capitán con `getTripulantesPorCargo("CAPITAN")` — la búsqueda ignora
@@ -136,7 +183,6 @@ operación rechazada.
 6. Agrega `new Terricola(new Consejero("Test consejero", 5, 10))`.
 7. `liquidador.imprimirLiquidacion(miNave)`.
 
-Verifica que el capitán decorado cobre 2030 PG (2000 del cargo con antigüedad
-+ 30 del subsidio vulcano) y que el consejero terrícola muestre sus cuatro
-conceptos por separado.
-
+Verifica que el capitán decorado cobre 3030 PG (1000 del cargo + 2000 de
+antigüedad, que sale de 1000 × 0,20 × 10, + 30 del subsidio vulcano) y que el
+consejero terrícola muestre sus cuatro conceptos por separado.
