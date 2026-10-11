@@ -15,7 +15,7 @@ clases**, y cualquier combinación se arma en tiempo de ejecución.
 
 ```java
 Tripulante capitan = new Vulcano(new Capitan("Spock", 10));
-// sueldo = (1000 + 1000 * 0.10 * 10) + 30 = 2030
+// sueldo = (1000 + 1000 * 0.20 * 10) + 30 = 3030
 ```
 
 ## Roles del patrón
@@ -58,7 +58,7 @@ classDiagram
     class Capitan {
         +calcularSueldo() double
     }
-    note for Capitan "1000 · 10% por año"
+    note for Capitan "1000 · 20% por año"
     class Teniente {
         +calcularSueldo() double
     }
@@ -66,7 +66,7 @@ classDiagram
     class Alferez {
         +calcularSueldo() double
     }
-    note for Alferez "200 · 2% por año"
+    note for Alferez "200 · 0,5% por año"
     class Consejero {
         -int cantidadConsejos
         -double importePorConsejo
@@ -137,7 +137,7 @@ cliente note la diferencia.
 flowchart LR
     subgraph obj["new Vulcano(new Capitan(Spock, 10))"]
         direction LR
-        V["Vulcano<br/>origen = Vulcano<br/>+30"] -->|tripulante| C["Capitan<br/>nombre = Spock<br/>cargo = Capitan<br/>remuneracion = 1000<br/>porcentajeAntiguedad = 0.10<br/>antiguedad = 10"]
+        V["Vulcano<br/>origen = Vulcano<br/>+30"] -->|tripulante| C["Capitan<br/>nombre = Spock<br/>cargo = Capitan<br/>remuneracion = 1000<br/>porcentajeAntiguedad = 0.20<br/>antiguedad = 10"]
     end
     Cliente["LiquidadorHaberes"] -->|ve un Tripulante| V
 ```
@@ -153,12 +153,12 @@ sequenceDiagram
 
     L->>V: calcularSueldo()
     V->>C: tripulante.calcularSueldo()
-    C-->>V: 1000 + 1000*0.10*10 = 2000
-    V-->>L: 2000 + 30 = 2030
+    C-->>V: 1000 + 1000*0.20*10 = 3000
+    V-->>L: 3000 + 30 = 3030
 
     L->>V: getListaConceptos()
     V->>C: tripulante.getListaConceptos()
-    C-->>V: ["Remuneracion por cargo (Capitan): 1000",<br/>"Adicional por antiguedad (10 anios): 1000"]
+    C-->>V: ["Remuneracion por cargo (Capitan): 1000",<br/>"Adicional por antiguedad (10 anios): 2000"]
     V->>V: add("Subsidio por origen (Vulcano)", 30)
     V-->>L: lista con 3 conceptos
 ```
@@ -168,9 +168,9 @@ El recibo resultante:
 ```text
 Capitan Spock (Vulcano, 10 anios)
 Remuneracion por cargo (Capitan): 1000.0 PG
-Adicional por antiguedad (10 anios): 1000.0 PG
+Adicional por antiguedad (10 anios): 2000.0 PG
 Subsidio por origen (Vulcano): 30.0 PG
-Su sueldo es: 2030.0 PG
+Su sueldo es: 3030.0 PG
 ```
 
 ## Secuencia: decorar un tripulante ya asignado a la nave
