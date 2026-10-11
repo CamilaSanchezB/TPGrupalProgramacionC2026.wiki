@@ -53,11 +53,11 @@ orden:
 
 ```java
 public static void main(String[] args) {
-    escenarioA();               // las 3 misiones, camino feliz
-    escenarioB();               // misión rechazada por falta de recursos
-    escenarioC();               // secuencias válidas e inválidas del motor warp
-    escenarioD();               // cargas de recursos rechazadas
-    testLiquidacionHaberes();   // recibos con cargos y orígenes decorados
+    Test.ejecutarEscenarioA();       // las 3 misiones, camino feliz
+    Test.ejecutarEscenarioB();       // misión rechazada por falta de recursos
+    Test.ejecutarEscenarioC();       // secuencias válidas e inválidas del motor warp
+    Test.ejecutarEscenarioD();       // cargas de recursos rechazadas
+    Test.ejecutarLiquidacion();      // recibos con cargos y orígenes decorados
 }
 ```
 
