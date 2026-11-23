@@ -25,6 +25,7 @@ El diseño se apoya en cuatro patrones de diseño, uno por subsistema:
 - [Patrón Factory — Naves](Patron-Factory-Naves)
 - [Liquidación de haberes](Liquidacion-de-Haberes)
 - [Bitácora e informes](Bitacora-e-Informes)
+- [Visor universo paralelo](Visor-universo-paralelo)
 - [Escenarios de prueba](Escenarios-de-Prueba)
 - [Compilar y ejecutar](Compilar-y-Ejecutar)
 
