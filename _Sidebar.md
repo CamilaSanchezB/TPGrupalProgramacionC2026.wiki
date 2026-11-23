@@ -15,7 +15,7 @@
 **Subsistemas**
 - [Liquidación de haberes](Liquidacion-de-Haberes)
 - [Bitácora e informes](Bitacora-e-Informes)
-- [Concurrencia — Productor-Consumidor](Concurrencia) — visor del universo paralelo con monitores.
+- [Visor universo paralelo.
 
 **Operación**
 - [Escenarios de prueba](Escenarios-de-Prueba)
