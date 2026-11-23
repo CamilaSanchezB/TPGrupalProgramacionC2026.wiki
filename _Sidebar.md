@@ -15,7 +15,7 @@
 **Subsistemas**
 - [Liquidación de haberes](Liquidacion-de-Haberes)
 - [Bitácora e informes](Bitacora-e-Informes)
-- [Visor universo paralelo.
+- [Visor universo paralelo](Visor-universo-paralelo)
 
 **Operación**
 - [Escenarios de prueba](Escenarios-de-Prueba)
