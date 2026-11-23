@@ -1,4 +1,4 @@
-## Visor del universo paralelo (concurrencia)
+## Visor del universo(concurrencia)
 
 Simulación de un problema tipo productor-consumidor que se observa en tiempo real:
 naves **generadoras** producen baterías y las depositan en una **plataforma de
